@@ -1,0 +1,25 @@
+# Ignore backend as it has its own standalone repository
+/backend/
+
+# Ignore node_modules
+node_modules/
+/native-app/node_modules/
+
+# Ignore IDE settings that shouldn't be shared
+.idea/
+.vscode/tasks.json
+.vscode/launch.json
+
+# Local env files
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db

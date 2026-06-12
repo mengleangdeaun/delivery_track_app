@@ -1,0 +1,15 @@
+{
+  "appId": "com.deliverytracking.driver",
+  "appName": "DLVR Driver",
+  "webDir": "www",
+  "server": {
+    "url": "http://10.0.2.2:8000/driver",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  },
+  "ios": {
+    "limitsNavigationsToAppBoundDomains": false
+  }
+}

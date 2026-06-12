@@ -1,0 +1,16 @@
+{
+  "name": "delivery-tracking-native",
+  "version": "1.0.0",
+  "description": "Native mobile app wrapper for Delivery Tracking",
+  "scripts": {
+    "sync": "cap sync"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.1",
+    "@capacitor/core": "^6.2.1",
+    "@capacitor/ios": "^6.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.1"
+  }
+}

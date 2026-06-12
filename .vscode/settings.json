@@ -1,0 +1,7 @@
+{
+  "git.openRepositoryInParentFolders": "never",
+  "git.ignoredRepositories": [
+    "c:\\laragon\\www",
+    "c:/laragon/www"
+  ]
+}
